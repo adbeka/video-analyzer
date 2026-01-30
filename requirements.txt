@@ -1,0 +1,6 @@
+pandas
+beautifulsoup4
+seaborn
+matplotlib
+requests
+lxml
